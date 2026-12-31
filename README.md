@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://y-harsha-vardhan.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/harsha-vardhan-yalamanchili">LinkedIn</a> ·
-  <a href="https://codeforces.com/profile/limitless__">Codeforces</a> ·
+  <a href="https://codeforces.com/profile/Rubberman">Codeforces</a> ·
   <a href="mailto:yharshavardhan37@gmail.com">Email</a>
 </p>
 
@@ -56,7 +56,7 @@ Full-stack menu browsing and order management platform with component-state cart
 ## Mentorship & Competitive Programming
 
 - **[Summer of Science — Cryptography & ZKP Mentorship](https://github.com/Y-Harsha-Vardhan/SoS-Cryptography-Mentorship)** — Mentored students on cryptographic primitives and Zero-Knowledge Proofs, curating resources and tracking mentee progress.
-- **[Codeforces Solutions Archive](https://github.com/Y-Harsha-Vardhan/Codeforces)** *(16 ★)* — C++ solutions and implementations from contests and practice ([`limitless__`](https://codeforces.com/profile/limitless__)).
+- **[Codeforces Solutions Archive](https://github.com/Y-Harsha-Vardhan/Codeforces)** *(16 ★)* — C++ solutions and implementations from contests and practice ([`Rubberman`](https://codeforces.com/profile/Rubberman)).
 
 ---
 
