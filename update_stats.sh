@@ -23,7 +23,7 @@ for Y in $YEARS; do
 done
 
 # Uptime: whole years only, update by hand
-AGE="19 years"
+AGE="20 years"
 
 fmt() { printf "%'d" "$1"; }
 REPOS_F=$(fmt "$REPOS"); STARS_F=$(fmt "$STARS"); COMMITS_F=$(fmt "$COMMITS")
